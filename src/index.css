@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+
+@theme {
+    --breakpoint-*: initial;
+    --breakpoint-sm : 570px;
+    --breakpoint-md : 780px;
+    --breakpoint-lg : 990px;
+    --breakpoint-xl : 1180px;
+    --breakpoint-xxl : 1500px;
+    --color-primary: #734BDF;
+    --font-onest : "Onest", sans-serif;
+}
+
+@utility container {
+    @apply mx-auto
+}
