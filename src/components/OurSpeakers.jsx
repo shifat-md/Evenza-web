@@ -25,13 +25,13 @@ const OurSpeakers = () => {
                         </div>
                         <div>
                             <img src={speakertwo} alt="" className='w-112.75' />
-                            <h3 className='text-[20px] font-semibold pt-7'>Sophia Rodrigues</h3>
-                            <p className='text-[16px] pt-3'>Global Marketing Director</p>
+                            <h3 className='text-[20px] font-semibold pt-7'>Jacob Jones</h3>
+                            <p className='text-[16px] pt-3'>Lead AI Research Scientist</p>
                         </div>
                         <div>
                             <img src={speakerthree} alt="" className='w-112.75' />
-                            <h3 className='text-[20px] font-semibold pt-7'>Sophia Rodrigues</h3>
-                            <p className='text-[16px] pt-3'>Global Marketing Director</p>
+                            <h3 className='text-[20px] font-semibold pt-7'>Arlene McCoy</h3>
+                            <p className='text-[16px] pt-3'>Innovation Strategy Expert</p>
                         </div>
                     </Flex>
                 </Container>

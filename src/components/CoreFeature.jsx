@@ -23,39 +23,59 @@ const CoreFeature = () => {
                             <div className='rounded-[10px] pl-10 text-white bg-white/10 hover:bg-primary'>
                                 <img src={CoreOne} alt="" className='pt-10' />
                                 <h3 className='pt-25 text-[20px] font-semibold'>Event Planning Manage</h3>
-                                <p className='pt-3 text-[16px]'>Deliver seamless virtual experience
+                                <p className='pt-3 text-[16px] pb-8'>Deliver seamless virtual experience
                                     with high-quality streaming and
                                     interactive tools.</p>
+                                <div className='bg-gray-500 w-66.5 h-px'></div>
+                                <div className='pt-8 pb-5'>Read more</div>
                             </div>
                         </div>
                         <div className='w-86.5'>
                             <div className='rounded-[10px] pl-10 text-white bg-white/10 hover:bg-primary'>
-                                <img src={CoreTwo} alt="" className='pt-10'/>
+                                <img src={CoreTwo} alt="" className='pt-10' />
                                 <h3 className='pt-25 text-[20px] font-semibold'>Event Planning Manage</h3>
-                                <p className='pt-3 text-[16px]'>Deliver seamless virtual experience
+                                <p className='pt-3 text-[16px] pb-8'>Deliver seamless virtual experience
                                     with high-quality streaming and
                                     interactive tools.</p>
+                                <div className='bg-gray-500 w-66.5 h-px'></div>
+                                <div className='pt-8 pb-5'>Read more</div>
                             </div>
                         </div>
                         <div className='w-86.5'>
                             <div className='rounded-[10px] pl-10 text-white bg-white/10 hover:bg-primary'>
-                                <img src={CoreThree} alt="" className='pt-10'/>
+                                <img src={CoreThree} alt="" className='pt-10' />
                                 <h3 className='pt-25 text-[20px] font-semibold'>Event Planning Manage</h3>
-                                <p className='pt-3 text-[16px]'>Deliver seamless virtual experience
+                                <p className='pt-3 text-[16px] pb-8'>Deliver seamless virtual experience
                                     with high-quality streaming and
                                     interactive tools.</p>
+                                <div className='bg-gray-500 w-66.5 h-px'></div>
+                                <div className='pt-8 pb-5'>Read more</div>
                             </div>
                         </div>
                         <div className='w-86.5'>
                             <div className='rounded-[10px] pl-10 text-white bg-white/10 hover:bg-primary'>
-                                <img src={CoreFour} alt="" className='pt-10'/>
+                                <img src={CoreFour} alt="" className='pt-10' />
                                 <h3 className='pt-25 text-[20px] font-semibold'>Event Planning Manage</h3>
-                                <p className='pt-3 text-[16px]'>Deliver seamless virtual experience
+                                <p className='pt-3 text-[16px] pb-8'>Deliver seamless virtual experience
                                     with high-quality streaming and
                                     interactive tools.</p>
+                                <div className='bg-gray-500 w-66.5 h-px'></div>
+                                <div className='pt-8 pb-5'>Read more</div>
                             </div>
                         </div>
                     </Flex>
+                    <div className='w-155 pt-15.5 mx-auto'>
+                        <p className=' text-white text-[16px]'>Join our team and help weave innovation, quality, and success together worldwide.</p>
+                        <Flex className='gap-2 mx-auto w-102.5 items-center'>
+                            <p className='font-bold text-[20px] text-white'>4.9/5</p>
+                            <i className="fa-solid fa-star text-center" style={{ color: "rgb(115, 75, 223)" }}></i>
+                            <i className="fa-solid fa-star" style={{ color: "rgb(115, 75, 223)" }}></i>
+                            <i className="fa-solid fa-star" style={{ color: "rgb(115, 75, 223)" }}></i>
+                            <i className="fa-solid fa-star" style={{ color: "rgb(115, 75, 223)" }}></i>
+                            <i className="fa-solid fa-star" style={{ color: "rgb(115, 75, 223)" }}></i>
+                            <p className='font-bold text-[20px] text-white'>Our 4200 Review</p>
+                        </Flex>
+                    </div>
                 </Container>
             </div>
         </>

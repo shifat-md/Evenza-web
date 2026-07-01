@@ -8,6 +8,7 @@ import OurSpeakers from './components/OurSpeakers'
 import EventSchedule from './components/EventSchedule'
 import PricingPlan from './components/PricingPlan'
 import Video from './components/Video'
+import FAQs from './components/FAQs'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -18,5 +19,6 @@ createRoot(document.getElementById('root')).render(
     <EventSchedule/>
     <PricingPlan/>
     <Video/>
+    <FAQs/>
   </StrictMode>,
 )

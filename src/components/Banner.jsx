@@ -3,6 +3,7 @@ import Video from '../assets/tri.svg'
 import Flex from './Flex'
 import Container from './Container'
 import Button from './Button'
+import CountDown from './CountDown'
 
 const Banner = () => {
     return (
@@ -20,10 +21,12 @@ const Banner = () => {
                                 <div className='relative rounded-full w-10 h-10 bg-primary'>
                                     <img src={Video} alt="" className='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2' />
                                 </div>
-                                <a href="#">Watch Video</a>
+                                <a href="#">Watch</a>
                             </Flex>
                         </Flex>
                         <p>Upcoming Speaker Reveal - Don't Miss Out</p>
+                        <CountDown/>
+                        
                     </div>
                 </Container>
             </div>

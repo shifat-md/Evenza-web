@@ -6,10 +6,19 @@ import Button from './Button'
 import Icon1 from '../assets/iconone.png'
 import Icon2 from '../assets/icontwo.png'
 import Icon3 from '../assets/iconthree.png'
+import ScrollVelocity from './ScrollVelocity/ScrollVelocity'
 
 const AboutUs = () => {
     return (
         <>
+            <ScrollVelocity
+                texts={['Latest Updates * New Announcements * Workshop Alerts * Live Notices * Event Countdown *']}
+                velocity={100}
+                className="custom-scroll-text"
+                numCopies={6}
+                damping={50}
+                stiffness={400}
+            />
             <Container>
                 <Flex>
                     <div className='w-169.5 pt-25'>
@@ -35,17 +44,17 @@ const AboutUs = () => {
                                 <img src={Icon2} alt="" />
                                 <h1 className='text-[20px] font-bold'>Receive real-time event updates.</h1>
                             </Flex>
-                        </Flex>    
-                            <Flex className='pt-10 gap-4'>
-                                <Button>Learn More About</Button>
-                                <Flex className='gap-4'>
-                                    <img src={Icon3} alt="" />
-                                    <div className='w-47.5'>
-                                        <h2 className='text-[20px] font-bold text-black'>Call now</h2>
-                                        <p className='text-[18px]'>+00 123 456 789</p>
-                                    </div>
-                                </Flex>
+                        </Flex>
+                        <Flex className='pt-10 gap-4'>
+                            <Button>Learn More About</Button>
+                            <Flex className='gap-4'>
+                                <img src={Icon3} alt="" />
+                                <div className='w-47.5'>
+                                    <h2 className='text-[20px] font-bold text-black'>Call now</h2>
+                                    <p className='text-[18px]'>+00 123 456 789</p>
+                                </div>
                             </Flex>
+                        </Flex>
                     </div>
                 </Flex>
             </Container>
