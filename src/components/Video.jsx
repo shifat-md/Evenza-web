@@ -2,6 +2,7 @@ import React, { useState } from 'react'
 import Vid from '../assets/Vid.png'
 import VideoBg from '../assets/video.mp4'
 
+
 const Video = () => {
 
   const [show,setShow] = useState(false)
