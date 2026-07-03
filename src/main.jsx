@@ -9,6 +9,10 @@ import EventSchedule from './components/EventSchedule'
 import PricingPlan from './components/PricingPlan'
 import Video from './components/Video'
 import FAQs from './components/FAQs'
+import TestiMonial from './components/TestiMonial'
+import LatestBlog from './components/LatestBlog'
+import Footer from './components/Footer'
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -20,5 +24,8 @@ createRoot(document.getElementById('root')).render(
     <PricingPlan/>
     <Video/>
     <FAQs/>
-  </StrictMode>,
+    <TestiMonial/>
+    <LatestBlog/>
+    <Footer/>
+  </StrictMode>
 )
