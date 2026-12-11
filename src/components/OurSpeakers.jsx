@@ -8,7 +8,7 @@ import speakerthree from '../assets/speakertres.png'
 const OurSpeakers = () => {
     return (
         <>
-            <div className='bg-white py-25'>
+            <div id='speakers' className='bg-white py-25'>
                 <Container>
                     <div className='w-201 mx-87.5 text-black'>
                         <Flex className='gap-4 justify-center'>

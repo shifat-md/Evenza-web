@@ -19,7 +19,7 @@ const AboutUs = () => {
                 damping={50}
                 stiffness={400}
             />
-            <Container>
+            <div id='about'><Container>
                 <Flex>
                     <div className='w-169.5 pt-25'>
                         <img src={AboutImg} alt="" />
@@ -57,7 +57,7 @@ const AboutUs = () => {
                         </Flex>
                     </div>
                 </Flex>
-            </Container>
+            </Container></div>
         </>
     )
 }

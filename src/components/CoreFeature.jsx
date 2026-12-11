@@ -27,7 +27,7 @@ const CoreFeature = () => {
                                     with high-quality streaming and
                                     interactive tools.</p>
                                 <div className='bg-gray-500 w-66.5 h-px'></div>
-                                <div className='pt-8 pb-5'>Read more</div>
+                                <a href='#schedule' className='read-more pt-8 pb-5 flex items-center gap-2'>Read more <i className='fa-solid fa-arrow-right text-sm'></i></a>
                             </div>
                         </div>
                         <div className='w-86.5'>
@@ -38,7 +38,7 @@ const CoreFeature = () => {
                                     with high-quality streaming and
                                     interactive tools.</p>
                                 <div className='bg-gray-500 w-66.5 h-px'></div>
-                                <div className='pt-8 pb-5'>Read more</div>
+                                <a href='#schedule' className='read-more pt-8 pb-5 flex items-center gap-2'>Read more <i className='fa-solid fa-arrow-right text-sm'></i></a>
                             </div>
                         </div>
                         <div className='w-86.5'>
@@ -49,7 +49,7 @@ const CoreFeature = () => {
                                     with high-quality streaming and
                                     interactive tools.</p>
                                 <div className='bg-gray-500 w-66.5 h-px'></div>
-                                <div className='pt-8 pb-5'>Read more</div>
+                                <a href='#schedule' className='read-more pt-8 pb-5 flex items-center gap-2'>Read more <i className='fa-solid fa-arrow-right text-sm'></i></a>
                             </div>
                         </div>
                         <div className='w-86.5'>
@@ -60,7 +60,7 @@ const CoreFeature = () => {
                                     with high-quality streaming and
                                     interactive tools.</p>
                                 <div className='bg-gray-500 w-66.5 h-px'></div>
-                                <div className='pt-8 pb-5'>Read more</div>
+                                <a href='#schedule' className='read-more pt-8 pb-5 flex items-center gap-2'>Read more <i className='fa-solid fa-arrow-right text-sm'></i></a>
                             </div>
                         </div>
                     </Flex>

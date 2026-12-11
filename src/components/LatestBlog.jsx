@@ -8,7 +8,7 @@ import Link3 from '../assets/link3.png'
 const LatestBlog = () => {
     return (
         <>
-            <div className='bg-white py-37.5'>
+            <div id='blog' className='bg-white py-37.5'>
                 <Container>
                     <div className='w-201 mx-87.5'>
                         <Flex className='gap-4 justify-center'>

@@ -14,12 +14,12 @@ const NavBar = () => {
                             <img src={Logo} alt="" />
                         </div>
                         <ul className='nav-links flex gap-5 items-center'>
-                            <li>Home</li>
-                            <li>About Us</li>
-                            <li>Schedule</li>
-                            <li>Blog</li>
-                            <li>Pages</li>
-                            <li>Contact Us</li>
+                            <li><a href='#home'>Home</a></li>
+                            <li><a href='#about'>About Us</a></li>
+                            <li><a href='#schedule'>Schedule</a></li>
+                            <li><a href='#blog'>Blog</a></li>
+                            <li><a href='#pricing'>Pages</a></li>
+                            <li><a href='#contact'>Contact Us</a></li>
                         </ul>
                         <Button>Join the Conference</Button>
                     </Flex>

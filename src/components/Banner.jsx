@@ -8,7 +8,7 @@ import CountDown from './CountDown'
 const Banner = () => {
     return (
         <>  
-            <div className='bg-[url(./assets/banner.png)] bg-cover bg-center bg-no-repeat py-37.5'>
+            <div id='home' className='bg-[url(./assets/banner.png)] bg-cover bg-center bg-no-repeat py-37.5'>
                 <Container>
                     <div className='text-white text-center'>
                         <h1 className='text-[76px] leading-20.75 font-extrabold'>Connecting Minds to Shape

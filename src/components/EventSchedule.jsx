@@ -22,7 +22,7 @@ const EventSchedule = () => {
 
     return (
         <>
-            <div className='bg-[url(./assets/EventSc.png)] bg-cover bg-center bg-no-repeat py-37.5'>
+            <div id='schedule' className='bg-[url(./assets/EventSc.png)] bg-cover bg-center bg-no-repeat py-37.5'>
                 <Container>
                     <div className='w-201 mx-87.5'>
                         <Flex className='gap-4 justify-center'>
