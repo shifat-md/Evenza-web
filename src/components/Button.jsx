@@ -1,8 +1,8 @@
 import React from 'react'
 
-const Button = ({children,className}) => {
+const Button = ({children,className = '',...rest}) => {
   return (
-    <button className={`${className} px-6 py-3.5 bg-primary rounded-full font-bold text-white`}>
+    <button type="button" {...rest} className={`btn-glow ${className} px-6 py-3.5 bg-primary rounded-full font-bold text-white cursor-pointer`}>
         {children}
     </button>
   )

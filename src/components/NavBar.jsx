@@ -7,13 +7,13 @@ import Button from './Button'
 const NavBar = () => {
     return (
         <>
-            <nav className='absolute top-0 left-0 w-full backdrop-blur-md bg-[ffffff11] text-white py-6.25'>
+            <nav className='absolute top-0 left-0 w-full backdrop-blur-md bg-white/5 border-b border-white/10 text-white py-6.25 z-50'>
                 <Container>
                     <Flex className='justify-between items-center'>
                         <div>
                             <img src={Logo} alt="" />
                         </div>
-                        <ul className='flex gap-5 items-center'>
+                        <ul className='nav-links flex gap-5 items-center'>
                             <li>Home</li>
                             <li>About Us</li>
                             <li>Schedule</li>
